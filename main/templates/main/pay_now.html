@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 wow fadeIn" data-wow-delay=".3s">
+            <div class="p-5 rounded bg-light shadow-sm">
+                <h2 class="mb-4 text-center">Pay Now</h2>
+                <form id="paypal-form" method="post" action="{% url 'process_paypal' %}">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label for="reason" class="form-label">Reason of Payment</label>
+                        <input type="text" name="reason" id="reason" class="form-control" placeholder="Enter payment reason" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="amount" class="form-label">Amount (USD)</label>
+                        <input type="number" name="amount" id="amount" class="form-control" placeholder="Enter amount" min="1" step="0.01" required>
+                    </div>
+                    <style>.pp-8ACJ49AE6HETN{text-align:center;border:none;border-radius:0.25rem;min-width:11.625rem;padding:0 2rem;height:2.625rem;font-weight:bold;background-color:#FFD140;color:#000000;font-family:"Helvetica Neue",Arial,sans-serif;font-size:1rem;line-height:1.25rem;cursor:pointer;}</style>
+<form action="https://www.paypal.com/ncp/payment/8ACJ49AE6HETN" method="post" target="_blank" style="display:inline-grid;justify-items:center;align-content:start;gap:0.5rem;">
+  <input class="pp-8ACJ49AE6HETN" type="submit" value="Pay Now" />
+  <img src=https://www.paypalobjects.com/images/Debit_Credit_APM.svg alt="cards" />
+  <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
+</form>
+                    <!-- <button type="submit" class="btn btn-primary w-100">Pay</button> -->
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

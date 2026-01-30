@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Our Blog - Quantum Core Software{% endblock %}
+
+{% block content %}
+<!-- Page Header Start -->
+<div class="container-fluid page-header py-5">
+    <div class="container text-center py-5">
+        <h1 class="display-2 text-white mb-4 animated slideInDown">Our Blog</h1>
+        <nav aria-label="breadcrumb animated slideInDown">
+            <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item"><a href="{% url 'index' %}">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                <li class="breadcrumb-item" aria-current="page">Blog</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+<!-- Page Header End -->
+
+<!-- Blog Start -->
+<!-- Blog Start -->
+<div class="container-fluid blog py-5 mb-5">
+    <div class="container">
+        <!-- Section Heading -->
+        <div class="text-center mx-auto pb-5" style="max-width: 600px;">
+            <h5 class="text-primary">Our Blog</h5>
+            <h1 class="mb-4" style="white-space: nowrap;">Latest Articles & Insights</h1>
+        </div>
+
+        <div class="row g-4">
+            <!-- Blog Card 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item h-100 d-flex flex-column">
+                    <div class="blog-img">
+                        <img src="{% static 'img/webdev.jpg' %}" class="img-fluid w-100 rounded" alt="Web Development">
+                    </div>
+                    <div class="blog-content flex-grow-1 d-flex flex-column justify-content-between">
+                        <h4 class="text-primary">Future of Web Development</h4>
+                        <p class="text-muted small">Published: Sept 2025</p>
+                        <p>At QuantumCore, we’re building scalable and modern web applications using the latest frameworks and technologies. Discover how responsive design and progressive web apps are shaping the future.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Card 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item h-100 d-flex flex-column">
+                    <div class="blog-img">
+                        <img src="{% static 'img/seo.jpg' %}" class="img-fluid w-100 rounded" alt="SEO">
+                    </div>
+                    <div class="blog-content flex-grow-1 d-flex flex-column justify-content-between">
+                        <h4 class="text-primary">Mastering SEO in 2025</h4>
+                        <p class="text-muted small">Published: Sept 2025</p>
+                        <p>SEO is no longer about keywords alone. QuantumCore’s SEO experts focus on search intent, voice optimization, and AI-driven strategies that put your brand in front of the right audience.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Card 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item h-100 d-flex flex-column">
+                    <div class="blog-img">
+                        <img src="{% static 'img/digital.jpg' %}" class="img-fluid w-100 rounded" alt="Digital Marketing">
+                    </div>
+                    <div class="blog-content flex-grow-1 d-flex flex-column justify-content-between">
+                        <h4 class="text-primary">Digital Marketing That Works</h4>
+                        <p class="text-muted small">Published: Sept 2025</p>
+                        <p>From social campaigns to data-driven strategies, QuantumCore helps businesses scale faster through effective digital marketing. Learn what’s driving engagement this year.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Blog End -->
+
+        <!-- Contact Start -->
+<div class="container-fluid py-5 mb-5">
+    <div class="container">
+        <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+            <h5 class="text-primary">Get In Touch</h5>
+            <h1 class="mb-3">Contact for any query</h1>
+        </div>
+        <div class="contact-detail position-relative p-5">
+            <div class="row g-5 mb-5 justify-content-center">
+                <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".3s">
+                    <div class="d-flex bg-light p-3 rounded">
+                        <div class="flex-shrink-0 btn-square bg-secondary rounded-circle" style="width: 64px; height: 64px;">
+                            <i class="fas fa-map-marker-alt text-white"></i>
+                        </div>
+                        <div class="ms-3">
+                            <h4 class="text-primary">Address</h4>
+                            <a href="https://goo.gl/maps/Zd4BCynmTb98ivUJ6" target="_blank" class="h5">4539 N 22ND ST STE R PHOENIX,AZ 85016</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".5s">
+                    <div class="d-flex bg-light p-3 rounded">
+                        <div class="flex-shrink-0 btn-square bg-secondary rounded-circle" style="width: 64px; height: 64px;">
+                            <i class="fa fa-phone text-white"></i>
+                        </div>
+                        <div class="ms-3">
+                            <h4 class="text-primary">Call Us</h4>
+                            <a class="h5" href="tel:+1 602-842-3490" target="_blank">+1 602-842-3490</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".7s">
+                    <div class="d-flex bg-light p-3 rounded">
+                        <div class="flex-shrink-0 btn-square bg-secondary rounded-circle" style="width: 64px; height: 64px;">
+                            <i class="fa fa-envelope text-white"></i>
+                        </div>
+                        <div class="contact-square d-flex flex-column justify-content-center align-items-center text-center">
+                            <h4 class="text-primary mb-2">Email Us</h4>
+                            <a class="h5 text-decoration-none text-break" href="mailto:info@quantumcoresoftware.com" target="_blank">info@quantumcoresoftware.com</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-5">
+            <div class="col-lg-6 wow fadeIn" data-wow-delay=".3s">
+    <div class="p-5 h-100 rounded contact-map bg-light">
+        <h2 class="mb-4">Pay Now</h2>
+        <form id="paypal-form" method="post" action="{% url 'process_paypal' %}">
+            {% csrf_token %}
+            <div class="mb-3">
+                <label for="reason" class="form-label">Reason of Payment</label>
+                <input type="text" name="reason" id="reason" class="form-control" placeholder="Enter payment reason" required>
+            </div>
+            <div class="mb-3">
+                <label for="amount" class="form-label">Amount (USD)</label>
+                <input type="number" name="amount" id="amount" class="form-control" placeholder="Enter amount" min="1" step="0.01" required>
+            </div>
+            <style>.pp-8ACJ49AE6HETN{text-align:center;border:none;border-radius:0.25rem;min-width:11.625rem;padding:0 2rem;height:2.625rem;font-weight:bold;background-color:#FFD140;color:#000000;font-family:"Helvetica Neue",Arial,sans-serif;font-size:1rem;line-height:1.25rem;cursor:pointer;}</style>
+<form action="https://www.paypal.com/ncp/payment/8ACJ49AE6HETN" method="post" target="_blank" style="display:inline-grid;justify-items:center;align-content:start;gap:0.5rem;">
+  <input class="pp-8ACJ49AE6HETN" type="submit" value="Pay Now" />
+  <img src=https://www.paypalobjects.com/images/Debit_Credit_APM.svg alt="cards" />
+  <section style="font-size: 0.75rem;"> Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="paypal" style="height:0.875rem;vertical-align:middle;"/></section>
+</form>
+        </form>
+    </div>
+</div>
+
+
+                <div class="col-lg-6 wow fadeIn" data-wow-delay=".5s">
+                    <div class="p-5 rounded contact-form">
+                        <div class="mb-4">
+                            <input type="text" class="form-control border-0 py-3" placeholder="Your Name" />
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" class="form-control border-0 py-3" placeholder="Your Email" />
+                        </div>
+                        <div class="mb-4">
+                            <input type="text" class="form-control border-0 py-3" placeholder="Project" />
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="w-100 form-control border-0 py-3" rows="6" cols="10" placeholder="Message"></textarea>
+                        </div>
+                        <div class="text-start">
+                            <button class="btn bg-primary text-white py-3 px-5" type="button">Send Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+</div>
+        <!-- Contact End -->
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container py-5 text-center">
+    <div class="alert alert-success shadow-lg">
+        <h1><i class="bi bi-check-circle-fill"></i> Payment Successful</h1>
+        <p>Thank you! Payment of <strong>${{ amount }}</strong> for <strong>{{ reason }}</strong> has been completed.</p>
+        <a href="{% url 'index' %}" class="btn btn-outline-success mt-3">Back to Home</a>
+    </div>
+</div>
+{% endblock %}
