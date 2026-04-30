@@ -28,7 +28,6 @@ SECRET_KEY = config('SECRET_KEY')
 DEBUG = config('DEBUG')
 
 ALLOWED_HOSTS =  ['quantumcoresoftware.com', 'www.quantumcoresoftware.com']
-# ALLOWED_HOSTS = [q]
 
 # Application definition
 
@@ -135,26 +134,8 @@ MEDIA_URL = '/media/'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-# # For testing in sandbox mode
-# PAYPAL_SANDBOX = True
+PAYPAL_PERSONAL_EMAIL = config('PAYPAL_PERSONAL_EMAIL')
 
-# PAYPAL_BUSINESS_EMAIL = "your-sandbox-business-email@example.com"  # Replace with your sandbox email
-# PAYPAL_LIVE_BUSINESS_EMAIL = "your-live-business-email@example.com"  # Your live PayPal email
-
-# PAYPAL_SANDBOX_URL = "https://www.sandbox.paypal.com/cgi-bin/webscr"
-# PAYPAL_LIVE_URL = "https://www.paypal.com/mep/dashboard"
-
-# # For testing with sandbox
-# PAYPAL_URL = "https://www.paypal.com/ncp/payment/8ACJ49AE6HETN"  # For test
-# # For live
-# # PAYPAL_URL = "https://www.paypal.com/cgi-bin/webscr"
-
-# PAYPAL_BUSINESS_EMAIL = "sunitatimilsina_98@hotmail.com"
-
-# Use personal PayPal email (you can get this from your PayPal account)
-PAYPAL_PERSONAL_EMAIL = config('PAYPAL_PERSONAL_EMAIL')  # e.g., khushi@gmail.com
-
-# Use live PayPal URL (since personal accounts don't work on sandbox)
 PAYPAL_URL = config('PAYPAL_URL')
 
 EMAIL_BACKEND = config('EMAIL_BACKEND')
